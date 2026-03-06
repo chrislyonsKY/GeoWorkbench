@@ -1,0 +1,14 @@
+{
+  "name": "@geoworkbench/session-memory",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "echo \"TODO: add lint for session memory\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "echo \"TODO: add tests for session memory\""
+  }
+}

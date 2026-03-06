@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+.vscode/settings.private.json
+.DS_Store
+*.log
+pnpm-lock.yaml
+package-lock.json
+.yarn/

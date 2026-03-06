@@ -1,0 +1,21 @@
+{
+  "name": "geoworkbench",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Planner-driven, agent-based GIS workbench scaffold",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -ws build",
+    "dev:web": "npm --workspace @geoworkbench/web run dev",
+    "dev:api": "npm --workspace @geoworkbench/api run dev",
+    "lint": "npm run -ws lint",
+    "typecheck": "npm run -ws typecheck",
+    "test": "npm run -ws test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
